@@ -1,0 +1,1 @@
+Esta pasta pertence ao projeto Git
